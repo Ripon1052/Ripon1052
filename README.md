@@ -61,18 +61,6 @@
 
 ---
 
-## Contribution Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ripon1052/Ripon1052/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ripon1052/Ripon1052/output/pacman-contribution-graph.svg" />
-    <img alt="Contribution graph" src="https://raw.githubusercontent.com/Ripon1052/Ripon1052/output/pacman-contribution-graph.svg" />
-  </picture>
-</p>
-
----
-
 ## Connect With Me
 
 <p align="left">
